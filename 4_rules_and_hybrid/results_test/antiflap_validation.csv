@@ -1,0 +1,6 @@
+,With anti-flapping (frozen),Without anti-flapping
+level changes per session,1.04,1.32
+% sessions with a flip,4.4,11.0
+% legit sessions asked to verify,8.5,8.0
+% legit sessions asked to re-auth,0.0,0.0
+% legit sessions reaching HIGH,0.75,0.75

@@ -1,0 +1,6 @@
+View,System,ATO logins,Normal logins,ROC AUC,95% CI low,95% CI high,% ATO with risk >= 40,% normal asked to verify
+A. Same logins (ML-scored),Rules-only,13,31239,0.724,0.585,0.845,7.7,0.0
+A. Same logins (ML-scored),ML-only,13,31239,0.528,0.361,0.7,23.1,12.5
+A. Same logins (ML-scored),Hybrid,13,31239,0.646,0.497,0.786,23.1,9.6
+B. All evaluated logins,Rules-only,18,37634,0.704,0.58,0.815,5.6,0.0
+B. All evaluated logins,Hybrid (rules where no ML),18,37634,0.64,0.512,0.758,16.7,7.9

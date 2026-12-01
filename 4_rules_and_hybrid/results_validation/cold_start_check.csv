@@ -1,0 +1,5 @@
+baseline_sessions,system,recall,fpr_normal,drift_escalation
+5,Rules-only (no ML yet),0.792,0.105,0.69
+10,Rules-only (no ML yet),0.772,0.095,0.725
+20,Rules-only (no ML yet),0.758,0.085,0.72
+30,Hybrid,0.742,0.03,0.465
