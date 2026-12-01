@@ -1,0 +1,9 @@
+signal,AUC drop (mean),AUC drop (std),F1 drop (mean),F1 drop (std)
+Resource deviation,0.143,0.001,0.092,0.004
+Sensitive access count,0.062,0.001,0.085,0.007
+Login hour,0.013,0.0,-0.005,0.003
+Request rate,0.012,0.0,0.018,0.006
+Privileged action count,0.005,0.0,0.003,0.002
+Device familiarity,0.0,0.0,-0.001,0.001
+Location familiarity,0.0,0.0,-0.001,0.002
+Failed action count,0.0,0.0,0.0,0.0

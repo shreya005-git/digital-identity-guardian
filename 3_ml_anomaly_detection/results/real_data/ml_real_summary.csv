@@ -1,0 +1,8 @@
+,0
+logins scored,31252.0
+takeovers scored,13.0
+takeovers caught (risk >= 40),0.231
+normal logins asked to verify,0.125
+ROC AUC,0.528
+ROC AUC 95% low,0.361
+ROC AUC 95% high,0.7

@@ -1,0 +1,6 @@
+session_type,sessions,alarm_%,detected_before_action_%,reached_HIGH_%
+normal,300,7.0,,0.0
+drift,300,33.3,,0.7
+subtle,300,58.7,37.7,44.0
+moderate,300,85.7,72.3,79.7
+strong,300,98.0,93.0,97.7

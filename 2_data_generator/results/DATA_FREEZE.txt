@@ -1,0 +1,7 @@
+Synthetic data FROZEN - generator seed 444
+4,000 sessions | 124,127 events | regenerated copy is identical to shared data/
+
+md5  5cddda81de8609e16a60e64f35e11cc2  users.csv
+md5  e4b69730df751c9483e366b0fca6b636  sessions.csv
+md5  1f165770159171bb72573f49eab3cf36  events.csv
+md5  b2fb1a3b6e8d08c6b9dc3f1718a85cdb  generate_synthetic_data.py

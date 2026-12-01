@@ -1,0 +1,21 @@
+,ML-only (test)
+precision,0.834
+recall,0.677
+f1,0.747
+recall_subtle,0.377
+recall_moderate,0.723
+recall_strong,0.93
+fpr_normal,0.07
+drift_escalation,0.333
+containment,0.637
+verify_bypass,0.095
+reauth_bypass,0.052
+latency_events,2.051
+containment_events,3.047
+unnecessary_verify,0.07
+unnecessary_reauth,0.0
+unnecessary_denial,0.003
+risk_transition,0.829
+hardA_escalated,0.34
+hardB_detected,0.4
+hardC_detected,0.64

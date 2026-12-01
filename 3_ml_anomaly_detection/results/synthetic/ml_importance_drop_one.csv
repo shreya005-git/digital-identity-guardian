@@ -1,0 +1,9 @@
+signal,F1 without it,F1 drop,subtle recall drop,drift false-alarm change,AUC drop
+Resource deviation,0.517,0.23,0.29,-0.03,0.063
+Sensitive access count,0.624,0.123,0.185,0.07,0.042
+Device familiarity,0.715,0.032,0.045,0.08,0.004
+Location familiarity,0.718,0.029,0.045,0.04,0.003
+Failed action count,0.722,0.025,0.04,-0.005,-0.001
+Request rate,0.73,0.017,0.025,-0.08,0.013
+Privileged action count,0.74,0.007,-0.02,0.015,-0.002
+Login hour,0.777,-0.03,-0.07,-0.04,-0.002

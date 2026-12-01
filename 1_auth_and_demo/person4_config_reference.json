@@ -1,0 +1,102 @@
+{
+  "seed": 444,
+  "rules_only": {
+    "k": 1.5,
+    "points": "behaviour_heavy"
+  },
+  "hybrid": {
+    "w1": 0.65,
+    "k": 1.5,
+    "points": "behaviour_heavy"
+  },
+  "points": {
+    "default": {
+      "new_device": 25,
+      "new_location": 20,
+      "odd_hour": 15,
+      "rate_high": 15,
+      "resource_dev": 15,
+      "sensitive_high": 10,
+      "privileged_high": 10,
+      "failed_any": 10
+    },
+    "context_heavy": {
+      "new_device": 30,
+      "new_location": 25,
+      "odd_hour": 20,
+      "rate_high": 10,
+      "resource_dev": 10,
+      "sensitive_high": 10,
+      "privileged_high": 10,
+      "failed_any": 10
+    },
+    "behaviour_heavy": {
+      "new_device": 20,
+      "new_location": 15,
+      "odd_hour": 10,
+      "rate_high": 20,
+      "resource_dev": 20,
+      "sensitive_high": 15,
+      "privileged_high": 15,
+      "failed_any": 10
+    }
+  },
+  "familiar_min": 0.1,
+  "hard_rule": {
+    "failed_privileged_at_least": 3,
+    "risk_floor": 70
+  },
+  "levels": {
+    "medium_at": 40,
+    "high_at": 70,
+    "high_after_events": 3,
+    "step_down_after_calm_events": 3,
+    "trust_floor_keeps_medium": 50
+  },
+  "sd_floor": {
+    "request_rate": 0.25,
+    "resource_deviation": 0.02,
+    "sensitive_access_count": 1.0,
+    "privileged_action_count": 0.5,
+    "hour": 1.0
+  },
+  "trust": {
+    "drop_when_risk_ge": 40,
+    "drop": "(risk - 30) / 4",
+    "recover_per_calm_event": 1,
+    "pass_bonus": 20,
+    "ceiling_after_pass": 85,
+    "ceiling_events": 10
+  },
+  "risk_adjust": {
+    "after_pass": -10,
+    "after_fail": 20,
+    "decay_per_event": 2
+  },
+  "verify_pass": {
+    "legit": 0.95,
+    "suspicious": 0.1
+  },
+  "reauth_pass": {
+    "legit": 0.95,
+    "suspicious": 0.05
+  },
+  "decision_matrix": {
+    "login": {
+      "LOW": "allow",
+      "MEDIUM": "allow",
+      "HIGH": "allow"
+    },
+    "normal": {
+      "LOW": "allow",
+      "MEDIUM": "allow",
+      "HIGH": "allow"
+    },
+    "sensitive": {
+      "LOW": "allow",
+      "MEDIUM": "verify",
+      "HIGH": "reauth"
+    }
+  },
+  "blocking": "none: an action is denied only when verify/re-auth fails"
+}

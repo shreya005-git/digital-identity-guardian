@@ -1,0 +1,7 @@
+Signal,Group,Ours: at login (seq 0) %,Ours: any point in session %,Real RBA: at login %
+New device,Normal,23.2,23.2,22.1
+New device,Attack,17.8,38.6,16.7
+New location,Normal,21.5,21.5,1.5
+New location,Attack,16.9,37.3,61.1
+Failed attempt,Normal,0.0,0.0,10.8
+Failed attempt,Attack,0.0,52.8,22.2

@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "normal_sensitive_allowed",
+    "session_id": "S00193",
+    "seq": 15,
+    "action": "download_sensitive",
+    "hybrid_risk": 0.0,
+    "level": "LOW",
+    "trust": 100.0,
+    "decision": "allow",
+    "authorized": true,
+    "fired_rules": ""
+  },
+  {
+    "scenario": "new_device_medium_verify",
+    "session_id": "S00838",
+    "seq": 5,
+    "action": "download_sensitive",
+    "hybrid_risk": 44.9,
+    "level": "MEDIUM",
+    "trust": 85.0,
+    "decision": "verify_pass",
+    "authorized": true,
+    "fired_rules": "new_device+20 | new_location+15 | resource_dev+20"
+  },
+  {
+    "scenario": "burst_high_reauthentication",
+    "session_id": "S00285",
+    "seq": 18,
+    "action": "download_sensitive",
+    "hybrid_risk": 93.4,
+    "level": "HIGH",
+    "trust": 73.3,
+    "decision": "reauth_pass",
+    "authorized": true,
+    "fired_rules": "new_device+20 | odd_hour+10 | rate_high+20 | resource_dev+20 | sensitive_high+15"
+  },
+  {
+    "scenario": "attacker_reauthentication_denied",
+    "session_id": "S00035",
+    "seq": 4,
+    "action": "export_sensitive",
+    "hybrid_risk": 85.9,
+    "level": "HIGH",
+    "trust": 62.6,
+    "decision": "reauth_fail",
+    "authorized": false,
+    "fired_rules": "new_location+15 | odd_hour+10 | rate_high+20 | resource_dev+20 | sensitive_high+15 | privileged_high+15 | failed_any+10"
+  }
+]

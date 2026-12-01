@@ -1,0 +1,5 @@
+Group,ATO logins,Users
+Total ATO logins,141,138
+In history (first 10 logins),39,38
+Evaluated (login 11+),18,18
+Not used: user has < 11 logins,84,84

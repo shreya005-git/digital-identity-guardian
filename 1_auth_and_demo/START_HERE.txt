@@ -1,0 +1,32 @@
+DIGITAL IDENTITY GUARDIAN — PERSON 1 COMPLETE DEMO
+=================================================
+
+QUICKEST WAY (NO PYTHON, NO INSTALLATION)
+
+1. Unzip this folder completely.
+2. Double-click OPEN_DEMO.html and open it in Chrome, Edge, Firefox, or Safari.
+3. Click SCENARIO 01 → Jump to key event. Repeat for 02, 03, 04.
+4. All four cards should show a green "PASS — expected outcome verified" at their key events.
+
+TRUE PYTHON RECOMPUTATION (NUMPY + PANDAS NEEDED)
+
+Mac:     Open Terminal, cd into this folder, run: python3 -m venv .venv
+         Then: .venv/bin/python -m pip install -r requirements.txt
+         Then: .venv/bin/python check_package.py
+         Then: .venv/bin/python live_demo_server.py
+         Open http://127.0.0.1:8765/ in your browser.
+
+Windows: Double-click START_WINDOWS.bat if Python 3 is installed.
+         Or read RUN_GUIDE.md for PowerShell commands.
+
+Linux:   Run ./START_LINUX.sh in the extracted folder.
+
+The browser-only version is a replay of PRECOMPUTED validation results.
+The Python version RECOMPUTES risk/trust/authorization from the included CSVs
+using Person 3's precomputed validation ML scores. It DOES NOT run ML model
+inference online, does NOT use the held-out test set, and simulates MFA.
+
+Included inputs: 124,127 events, 4,000 sessions, 31,281 validation scores.
+
+For full folder map, verification expected output, and troubleshooting,
+read RUN_GUIDE.md.
